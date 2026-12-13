@@ -3,11 +3,9 @@
 <img src="assets/images/logos/logo.webp" alt="Supercar Gallery" width="104" />
 
 # <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23ff6a00" width="20" height="20" align="absmiddle" alt="shield-check" /> RELATÓRIO DE AUDITORIA
-### SUPERCAR GALLERY
+### GALERIA DE SUPERCARROS
 
 **Revisão técnica estática · HTML · CSS · JavaScript · recursos**
-
-<sub>Ícones personalizados: [Lucide](https://lucide.dev/) · SVG via [Iconify](https://iconify.design/)</sub>
 
 </div>
 
