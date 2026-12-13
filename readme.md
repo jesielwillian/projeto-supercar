@@ -2,7 +2,7 @@
 
 <img src="assets/images/logos/logo.webp" alt="Supercar Gallery" width="112" />
 
-# SUPERCAR GALLERY <img src="https://api.iconify.design/lucide/gauge.svg?color=%23ff6a00" width="18" height="18" align="absmiddle" alt="gauge" />
+# GALERIA DE SUPERCARROS <img src="https://api.iconify.design/lucide/gauge.svg?color=%23ff6a00" width="18" height="18" align="absmiddle" alt="gauge" />
 
 ### ENGENHARIA. DESIGN. PERFORMANCE.
 
