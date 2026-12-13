@@ -1,171 +1,125 @@
-## Ícones Font Awesome
+<div align="center">
 
-A interface utiliza Font Awesome 6.7.2 para setas, controles, ações e ícones funcionais. Consulte `ICONES-FONTAWESOME.md` para o inventário das substituições.
+<img src="assets/images/logos/logo.webp" alt="Supercar Gallery" width="112" />
 
-# 🏁 Supercar Gallery
+# SUPERCAR GALLERY <img src="https://api.iconify.design/lucide/gauge.svg?color=%23ff6a00" width="18" height="18" align="absmiddle" alt="gauge" />
 
-> **Uma experiência digital dedicada à engenharia, ao design e à performance dos supercarros mais extraordinários do mundo.**
+### ENGENHARIA. DESIGN. PERFORMANCE.
 
-A **Supercar Gallery** é uma aplicação web de página única (SPA) para explorar uma coleção de supercarros e hipercarros. O projeto combina uma interface escura de estética premium com catálogo interativo, filtros, detalhes técnicos, favoritos, comparação de veículos, agendamento demonstrativo de test drive e uma área administrativa local.
+**Uma experiência digital dedicada aos supercarros e hipercarros mais extraordinários.**
+
+<sub>Ícones Lucide personalizados em laranja · SVG via Iconify</sub>
+
+</div>
 
 ---
 
-## 📌 Índice
+A **Supercar Gallery** é uma aplicação web de página única (SPA) para explorar uma coleção de supercarros e hipercarros. A interface reúne catálogo interativo, pesquisa, filtros, detalhes técnicos, favoritos, comparação de veículos, formulário demonstrativo de test drive e uma área administrativa local.
 
-- [Visão geral](#-visão-geral)
-- [Funcionalidades](#-funcionalidades)
-- [Tecnologias e dependências](#-tecnologias-e-dependências)
-- [Mapa completo do projeto](#-mapa-completo-do-projeto)
-- [Arquitetura da aplicação](#-arquitetura-da-aplicação)
-- [Como executar](#-como-executar)
-- [Onde editar cada parte](#-onde-editar-cada-parte)
-- [Dados e armazenamento](#-dados-e-armazenamento)
-- [Responsividade e organização do CSS](#-responsividade-e-organização-do-css)
-- [Cuidados e limitações](#-cuidados-e-limitações)
-- [Próximas evoluções](#-próximas-evoluções)
+> Projeto front-end estático desenvolvido com HTML, CSS e JavaScript. Os dados e as operações administrativas desta versão são armazenados no próprio navegador.
 
-## ✨ Visão geral
+## <img src="https://api.iconify.design/lucide/list.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="list" /> Índice
+
+- [Visão geral](#visao-geral)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologias](#tecnologias)
+- [Estrutura do projeto](#estrutura-do-projeto)
+- [Arquitetura](#arquitetura)
+- [Como executar](#como-executar)
+- [Personalização](#personalizacao)
+- [Dados e armazenamento](#dados-e-armazenamento)
+- [Responsividade](#responsividade)
+- [Limitações e segurança](#limitacoes-e-seguranca)
+- [Melhorias futuras](#melhorias-futuras)
+- [Licença e créditos](#licenca-e-creditos)
+
+<a id="visao-geral"></a>
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="sparkles" /> Visão geral
 
 | Área | Descrição |
 |---|---|
-| Identidade visual | Tema escuro, detalhes dourados, tipografia tecnológica e cartões com efeitos sutis |
-| Página inicial | Hero, destaques e chamadas para explorar a coleção |
+| Página inicial | Apresentação da galeria e veículos em destaque |
 | Garagem | Catálogo com pesquisa, filtros e ordenação |
-| Detalhes | Página de informações e especificações de cada veículo |
-| Favoritos | Lista pessoal de veículos salvos no navegador |
-| Comparação | Seleção e comparação de características dos veículos |
-| Test drive | Formulário demonstrativo para iniciar um agendamento |
-| Administração | Acesso local, gerenciamento demonstrativo do catálogo e controles administrativos |
-| Código Full-Stack | Área demonstrativa com arquivos e exemplos de código apresentados pela interface |
+| Detalhes | Informações e especificações de cada veículo |
+| Favoritos | Lista de veículos salvos no navegador |
+| Comparação | Seleção e comparação de características |
+| Test drive | Formulário demonstrativo com veículo selecionado |
+| Administração | Gerenciamento local e demonstrativo do catálogo |
+| Código Full-Stack | Área de interface com exemplos de código demonstrativos |
 
-## 🚘 Funcionalidades
+<a id="funcionalidades"></a>
+## <img src="https://api.iconify.design/lucide/car-front.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="car-front" /> Funcionalidades
 
 - Navegação entre as visualizações sem recarregar a página.
-- Catálogo inicial de veículos com dados técnicos e imagens.
-- Pesquisa e filtros por critérios disponíveis na interface.
-- Ordenação e apresentação de veículos em cartões.
-- Visualização detalhada e visualização rápida.
-- Inclusão e remoção de favoritos.
-- Exportação da lista de favoritos.
+- Catálogo inicial com dados técnicos e imagens dos veículos.
+- Pesquisa, filtros e ordenação do catálogo.
+- Cartões, detalhes e visualização rápida dos veículos.
+- Inclusão, remoção e exportação de favoritos.
 - Comparação de veículos selecionados.
-- Formulário de test drive com preenchimento contextual do veículo.
-- Área administrativa demonstrativa para visualizar, cadastrar, editar e excluir veículos.
+- Formulário demonstrativo de test drive com preenchimento contextual.
+- Painel administrativo local para visualizar, cadastrar, editar e excluir veículos.
 - Alteração local da senha administrativa e encerramento da sessão.
-- Select personalizado, notificações e modais.
-- Recursos de animação, efeitos de rolagem e adaptação para desktop, tablets e celulares.
-- Otimização de imagens adicionadas pela interface e recursos de exportação/compactação quando acionados.
+- Select personalizado, modais e notificações.
+- Animações e efeitos de rolagem.
+- Layout adaptável a desktops, tablets e celulares.
+- Recursos de otimização de imagens e exportação/compactação disponibilizados pela interface.
 
-## 🧰 Tecnologias e dependências
+<a id="tecnologias"></a>
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="layers" /> Tecnologias
 
-| Tecnologia | Papel no projeto |
+| Tecnologia | Utilização |
 |---|---|
-| HTML5 | Estrutura semântica e conteúdo da aplicação |
+| HTML5 | Estrutura e conteúdo da aplicação |
 | CSS3 | Identidade visual, componentes, animações e responsividade |
-| JavaScript Vanilla | Estado, navegação, catálogo, filtros e interações |
-| Tailwind CSS (CDN) | Classes utilitárias usadas no HTML |
+| JavaScript Vanilla | Estado, navegação, catálogo e interações |
+| Tailwind CSS (CDN) | Classes utilitárias utilizadas no HTML |
 | GSAP | Animações e transições |
 | GSAP ScrollTrigger | Animações vinculadas à rolagem |
-| Font Awesome | Biblioteca de ícones |
+| Font Awesome 6.7.2 | Ícones funcionais da interface |
 | Google Fonts | Orbitron, Inter e JetBrains Mono |
 | JSZip | Geração de arquivos ZIP pela interface |
 
-As bibliotecas externas são carregadas por CDN. Portanto, a primeira abertura precisa de conexão com a internet para carregar fontes, estilos utilitários, ícones e bibliotecas externas.
+As bibliotecas externas são carregadas por CDN. A primeira abertura precisa de conexão com a internet para carregar fontes, estilos utilitários, ícones e bibliotecas externas.
 
----
-
-## 🗂️ Mapa completo do projeto
+<a id="estrutura-do-projeto"></a>
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="folder-tree" /> Estrutura do projeto
 
 ```text
-supercar/
-│
-├── index.html
-│   ├── Metadados, título e dependências externas
-│   ├── Configuração do tema Tailwind
-│   ├── Ajuste específico do campo de data do test drive
-│   ├── Tela de carregamento
-│   ├── Cabeçalho e navegação
-│   ├── Visualização inicial (home)
-│   ├── Garagem / catálogo de veículos
-│   ├── Detalhes do veículo
-│   ├── Favoritos
-│   ├── Acesso e painel administrativo
-│   ├── Área demonstrativa de código Full-Stack
-│   ├── Rodapé, modais e notificações
-│   └── Inclusão do JavaScript principal
-│
+projeto-supercar/
 ├── assets/
 │   ├── css/
 │   │   └── style.css
-│   │       ├── A. Variáveis globais (:root)
-│   │       ├── B. Base, tipografia e efeitos
-│   │       ├── C. Botões e cartões
-│   │       ├── D. Movimento e revelação
-│   │       ├── E. Formulários
-│   │       ├── F. Modais e notificações
-│   │       ├── G. Componentes diversos
-│   │       ├── H. Keyframes
-│   │       ├── I. Responsividade principal
-│   │       ├── J. Tipografia fluida
-│   │       ├── K. Select personalizado
-│   │       ├── L. Zoom de imagens
-│   │       ├── M. Painel de personalização
-│   │       ├── N. Compatibilidade mobile
-│   │       ├── O. Página de código Full-Stack
-│   │       ├── P. Comparação de veículos
-│   │       ├── Q. Cabeçalho em tablets
-│   │       ├── R. Hero desktop e rodapé em tablets
-│   │       ├── S. Acesso administrativo
-│   │       └── Ajustes finais de espaçamento e test drive
-│   │
-│   ├── js/
-│   │   └── app.js
-│   │       ├── 01. Configuração e dados iniciais
-│   │       ├── 02. Estado global
-│   │       ├── 03. Utilitários
-│   │       ├── 04. Persistência
-│   │       ├── 05. Modais e roteamento
-│   │       ├── 06. Catálogo e filtros
-│   │       ├── 07. Favoritos
-│   │       ├── 08. Detalhes, visualização rápida e test drive
-│   │       ├── 09. Acesso e painel administrativo
-│   │       ├── 10. Comparação de veículos
-│   │       ├── 11. Select personalizado
-│   │       ├── 12. Visualizador de código Full-Stack
-│   │       └── 13. Inicialização
-│   │
-│   └── images/
-│       ├── banners/
-│       │   └── ferrari-499p.webp
-│       ├── icons/
-│       ├── logos/
-│       │   └── logo.webp
-│       ├── pages/
-│       ├── vehicles/
-│       │   ├── aston-martin-valkyrie.webp
-│       │   ├── ferrari-sf90-stradale.webp
-│       │   ├── koenigsegg-jesko-absolut.webp
-│       │   ├── lamborghini-revuelto.webp
-│       │   ├── mclaren-750s.webp
-│       │   ├── pagani-huayra-r.webp
-│       │   └── rimac-nevera.webp
-│       └── img-preview.webp
-│
-├── .gitignore
+│   ├── images/
+│   │   ├── banners/
+│   │   │   └── ferrari-499p.webp
+│   │   ├── favicon/
+│   │   ├── icons/
+│   │   ├── logos/
+│   │   │   └── logo.webp
+│   │   ├── pages/
+│   │   └── vehicles/
+│   │       └── imagens dos veículos (.webp)
+│   └── js/
+│       └── app.js
+├── index.html
+├── auditoria.md
 ├── license
-└── README.md
+├── readme.md
+└── .gitignore
 ```
 
-> As pastas `icons/` e `pages/` estão preparadas para receber novos recursos visuais. Os arquivos `.gitkeep` mantêm essas pastas no controle de versão mesmo quando estão vazias.
+As pastas de imagens também podem conter arquivos `.gitkeep` para permanecerem versionadas enquanto estiverem vazias.
 
-## 🧭 Arquitetura da aplicação
+<a id="arquitetura"></a>
+## <img src="https://api.iconify.design/lucide/workflow.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="workflow" /> Arquitetura
 
-A aplicação é organizada em três camadas principais:
+A aplicação está organizada em três arquivos centrais:
 
 1. **`index.html` — estrutura:** contém as visualizações, componentes, modais e pontos de montagem da interface.
-2. **`assets/css/style.css` — apresentação:** concentra o tema, os componentes visuais, animações e ajustes responsivos.
+2. **`assets/css/style.css` — apresentação:** concentra o tema visual, os componentes, as animações e os ajustes responsivos.
 3. **`assets/js/app.js` — comportamento:** controla os dados, o estado, a navegação, os eventos e a persistência no navegador.
 
-### Visualizações principais
+### Visualizações da interface
 
 | Identificador | Responsabilidade |
 |---|---|
@@ -176,87 +130,72 @@ A aplicação é organizada em três camadas principais:
 | `view-login` | Acesso e painel administrativo |
 | `view-backend` | Conteúdo demonstrativo de código Full-Stack |
 
-O JavaScript controla a navegação por hash/rota e alterna a visualização ativa. Assim, a navegação acontece dentro da mesma página.
+### Organização do JavaScript
 
-### Organização interna do JavaScript
+O arquivo `app.js` possui um sumário interno e está organizado por áreas funcionais:
 
-O arquivo `app.js` possui um sumário no início e está dividido em 13 seções. Para localizar uma funcionalidade, procure pelo título da seção ou pelo nome da função.
+- Configuração e dados iniciais.
+- Estado global e utilitários.
+- Persistência no navegador.
+- Modais e roteamento.
+- Catálogo, pesquisa, filtros e ordenação.
+- Favoritos e exportação.
+- Detalhes, visualização rápida e test drive.
+- Acesso e painel administrativo.
+- Comparação de veículos.
+- Select personalizado.
+- Visualizador de código demonstrativo.
+- Inicialização e registro de eventos.
 
-| Seção | O que procurar |
-|---|---|
-| Dados iniciais | `DEFAULT_CARS`, `HERO_FERRARI`, imagens permitidas e configurações |
-| Estado global | Variáveis que representam seleções e estado atual |
-| Utilitários | Formatação, notificações, cópia e tratamento de imagens |
-| Persistência | Leitura e gravação no armazenamento do navegador |
-| Roteamento | Abertura/fechamento de modais e troca de visualizações |
-| Catálogo | Renderização, pesquisa, filtros e ordenação |
-| Favoritos | Alternância, sincronização, renderização e exportação |
-| Detalhes e test drive | Ficha do veículo, visualização rápida e formulário |
-| Administração | Login demonstrativo, estoque e operações de cadastro |
-| Comparação | Seleção e renderização dos veículos comparados |
-| Select | Personalização e sincronização dos campos |
-| Código Full-Stack | Visualização e download de arquivos demonstrativos |
-| Inicialização | Eventos e configuração executados ao carregar a aplicação |
-
----
-
-## 🚀 Como executar
+<a id="como-executar"></a>
+## <img src="https://api.iconify.design/lucide/terminal.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="terminal" /> Como executar
 
 Não é necessário instalar dependências nem executar um processo de build para abrir a versão estática.
 
-### Opção 1 — Abrir no navegador
+### Opção 1 — Abrir diretamente
 
 1. Extraia o ZIP ou clone o repositório.
-2. Abra a pasta `supercar`.
-3. Abra o arquivo `index.html` no navegador.
+2. Entre na pasta `projeto-supercar`.
+3. Abra `index.html` no navegador.
 
 ### Opção 2 — Servidor local (recomendado)
 
-Com Python instalado, abra o terminal dentro da pasta do projeto e execute:
+Com Python instalado, abra o terminal na pasta raiz do projeto e execute:
 
 ```bash
 python -m http.server 8000
 ```
 
-Acesse no navegador:
+Acesse:
 
 ```text
 http://localhost:8000
 ```
 
-Um servidor local costuma oferecer um comportamento mais previsível para carregamento de arquivos e recursos do navegador.
+<a id="personalizacao"></a>
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="wrench" /> Personalização
 
----
-
-## 🛠️ Onde editar cada parte
-
-| Quero alterar... | Arquivo / local |
+| O que deseja alterar | Onde procurar |
 |---|---|
-| Título, descrição e metadados | `index.html` — seção `<head>` |
-| Textos, títulos e estrutura das telas | `index.html` |
-| Cores, fontes e medidas globais | `assets/css/style.css` — primeiro `:root` |
-| Botões, cartões, formulários e modais | `assets/css/style.css` — seção correspondente |
-| Animações | `assets/css/style.css` — seção `KEYFRAMES` |
-| Ajustes para tablet e celular | `assets/css/style.css` — blocos `@media` |
-| Veículos do catálogo inicial | `assets/js/app.js` — `DEFAULT_CARS` |
-| Veículo de destaque da home | `assets/js/app.js` — `HERO_FERRARI` |
-| Regras de imagens aceitas | `assets/js/app.js` — `AVAILABLE_IMAGE_PATHS` |
-| Favoritos e armazenamento | `assets/js/app.js` — seção de persistência e favoritos |
-| Login e painel administrativo | `assets/js/app.js` — seção administrativa |
-| Comparação de veículos | `assets/js/app.js` — seção de comparação |
+| Título, metadados e estrutura das telas | `index.html` |
+| Cores, fontes, medidas e componentes | `assets/css/style.css` |
+| Animações e breakpoints | `assets/css/style.css` |
+| Veículos iniciais | `DEFAULT_CARS` em `assets/js/app.js` |
+| Veículo em destaque | `HERO_FERRARI` em `assets/js/app.js` |
+| Caminhos de imagens permitidas | `AVAILABLE_IMAGE_PATHS` em `assets/js/app.js` |
+| Favoritos e persistência | Seções de persistência e favoritos em `assets/js/app.js` |
+| Administração | Seção administrativa em `assets/js/app.js` |
 | Imagens dos veículos | `assets/images/vehicles/` |
 | Banner principal | `assets/images/banners/` |
-| Logo | `assets/images/logos/` |
+| Logotipo | `assets/images/logos/` |
 
 ### Alterar cores e identidade visual
 
-As variáveis globais estão no início de `assets/css/style.css`, dentro de `:root`. É o primeiro lugar para procurar quando quiser mudar as cores, fontes, raios, sombras, larguras e medidas gerais.
+Comece pelas variáveis globais no bloco `:root`, no início de `assets/css/style.css`. As variáveis específicas de telas menores permanecem nos respectivos breakpoints.
 
-As variáveis de espaçamento global também estão centralizadas nesse bloco. As variáveis que mudam especificamente em telas pequenas permanecem dentro do `@media` correspondente.
+### Adicionar um veículo
 
-### Adicionar um veículo ao catálogo
-
-Os veículos iniciais ficam no array `DEFAULT_CARS`, em `assets/js/app.js`. Um registro segue este formato:
+Os veículos iniciais ficam no array `DEFAULT_CARS`, em `assets/js/app.js`. Um registro utiliza propriedades semelhantes a estas:
 
 ```js
 {
@@ -278,70 +217,60 @@ Os veículos iniciais ficam no array `DEFAULT_CARS`, em `assets/js/app.js`. Um r
 }
 ```
 
-Use um `id` único e confira se o caminho da imagem corresponde exatamente ao arquivo existente.
+Use um `id` único e confirme se o caminho da imagem corresponde ao nome e à localização do arquivo. Se a imagem for selecionável pela interface administrativa, confira também a lista `AVAILABLE_IMAGE_PATHS`.
 
-### Adicionar ou substituir imagens
+<a id="dados-e-armazenamento"></a>
+## <img src="https://api.iconify.design/lucide/database.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="database" /> Dados e armazenamento
 
-1. Coloque o arquivo na pasta adequada em `assets/images/`.
-2. Prefira WebP para imagens fotográficas, com dimensões proporcionais ao espaço em que serão exibidas.
-3. Atualize o caminho correspondente nos dados do veículo ou no HTML.
-4. Quando a imagem for usada como imagem de veículo cadastrável, confira também a lista `AVAILABLE_IMAGE_PATHS` em `app.js`.
-5. Teste a imagem em desktop e celular.
-
----
-
-## 💾 Dados e armazenamento
-
-A versão atual utiliza o armazenamento do próprio navegador:
+A versão atual utiliza o armazenamento do navegador:
 
 | Chave | Armazenamento | Finalidade |
 |---|---|---|
-| `sg_cars_v2` | `localStorage` | Dados do catálogo de veículos |
+| `sg_cars_v2` | `localStorage` | Dados do catálogo |
 | `sg_favs` | `localStorage` | Veículos favoritos |
 | `sg_admin_password` | `localStorage` | Senha administrativa demonstrativa |
 | `sg_admin` | `sessionStorage` | Estado da sessão administrativa |
 
-Esses dados são locais ao navegador e não são sincronizados entre dispositivos ou usuários. Limpar os dados do site pode apagar as informações salvas.
+Os dados são locais ao navegador e não são sincronizados entre dispositivos ou usuários. Limpar os dados do site pode apagar as informações salvas.
 
-## 📱 Responsividade e organização do CSS
+<a id="responsividade"></a>
+## <img src="https://api.iconify.design/lucide/smartphone.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="smartphone" /> Responsividade
 
-O CSS foi separado por áreas de responsabilidade e possui um mapa no próprio início do arquivo.
+O CSS está organizado por áreas de responsabilidade e contém ajustes para diferentes larguras de tela.
 
-- As propriedades de cada regra seguem ordem alfabética sempre que a reorganização não prejudica fallbacks, prefixos ou a leitura.
 - As variáveis globais ficam reunidas no `:root` inicial.
-- As variáveis específicas de mobile permanecem nos seus respectivos breakpoints.
-- Os `@keyframes` ficam reunidos em uma única seção.
-- Os blocos `@media` preservam a ordem funcional de aplicação.
+- As regras responsivas permanecem em seus respectivos blocos `@media`.
+- Os `@keyframes` ficam agrupados em uma seção própria.
+- A ordem das media queries deve ser preservada: regras posteriores podem sobrescrever regras anteriores e alguns ajustes finais são intencionais.
 
-**Importante:** a ordem das media queries não deve ser alterada mecanicamente apenas para agrupar larguras. Em CSS, regras posteriores podem sobrescrever regras anteriores; alguns ajustes finais do projeto foram mantidos no fim intencionalmente para prevalecer sobre estilos anteriores.
+<a id="limitacoes-e-seguranca"></a>
+## <img src="https://api.iconify.design/lucide/shield-alert.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="shield-alert" /> Limitações e segurança
 
-## ⚠️ Cuidados e limitações
-
-- **Administração demonstrativa:** o login e a troca de senha são locais. A senha é armazenada no navegador e não há autenticação segura no servidor. Não utilize esse mecanismo para proteger dados reais.
-- **Sem backend ativo:** esta versão é uma aplicação estática executada no navegador. A área chamada “Código Full-Stack” apresenta conteúdo demonstrativo; não significa que exista uma API Flask ou banco de dados conectado.
+- **Administração demonstrativa:** o login e a troca de senha são locais. A senha é armazenada no navegador e não existe autenticação segura no servidor.
+- **Sem backend conectado:** esta versão é uma aplicação estática. A área chamada “Código Full-Stack” apresenta conteúdo demonstrativo e não representa uma API ou banco de dados ativo.
 - **Persistência local:** catálogo, favoritos e credenciais demonstrativas não são compartilhados entre navegadores ou dispositivos.
 - **Dependências externas:** Tailwind, GSAP, ScrollTrigger, JSZip, Font Awesome e Google Fonts dependem de conexão para serem carregados por CDN.
 - **Dados automotivos:** preços e especificações têm finalidade demonstrativa e devem ser conferidos antes de qualquer uso comercial.
 
-## 🔭 Próximas evoluções
+**Não utilize o painel administrativo atual para proteger dados ou operações reais.** Para produção, implemente autenticação e autorização no backend, hash de senhas, sessões seguras e validação no servidor.
+
+<a id="melhorias-futuras"></a>
+## <img src="https://api.iconify.design/lucide/milestone.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="milestone" /> Melhorias futuras
 
 - Criar uma API para catálogo, favoritos e administração.
-- Implementar autenticação real com senhas protegidas e permissões.
-- Persistir dados em SQLite ou PostgreSQL.
+- Implementar autenticação real e controle de permissões.
+- Persistir dados em banco de dados.
 - Implementar upload de imagens no servidor.
 - Criar testes automatizados para filtros, formulários e operações administrativas.
 - Adicionar validação de dados e tratamento de erros no backend.
-- Implementar otimização de imagens e carregamento sob demanda.
+- Implementar otimização adicional de imagens e carregamento sob demanda.
 
-Esses pontos são sugestões de evolução, não funcionalidades de backend já implementadas nesta versão.
+Esses itens são sugestões de evolução, não funcionalidades de backend já implementadas nesta versão.
 
----
-
-## 📄 Licença
+<a id="licenca-e-creditos"></a>
+## <img src="https://api.iconify.design/lucide/file-text.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="file-text" /> Licença e créditos
 
 Consulte o arquivo [`license`](license) incluído na raiz do projeto.
-
-## 👨‍💻 Créditos
 
 Desenvolvido por **Jesi Solutions**.
 
@@ -349,65 +278,3 @@ Desenvolvido por **Jesi Solutions**.
   <strong>SUPERCAR GALLERY</strong><br>
   <em>Beyond performance. A gallery of automotive excellence.</em>
 </p>
-
-
----
-
-## ⚡ Otimizações aplicadas
-
-- Bibliotecas GSAP, ScrollTrigger e JSZip carregadas com `defer` para não bloquear a análise inicial do HTML.
-- O Tailwind CDN permanece síncrono porque gera CSS utilitário em tempo de execução; adiá-lo com `defer` provocava um primeiro paint sem os estilos utilitários e um salto visual após o carregamento.
-- Imagens geradas dinamicamente usam carregamento tardio (`loading="lazy"`) e decodificação assíncrona.
-- Logo PNG substituído por WebP com transparência, reduzindo o arquivo de aproximadamente 1,16 MB para 223 KB.
-- Dados dinâmicos exibidos nos cartões, detalhes, favoritos e painel administrativo passam por escape HTML.
-- URLs de imagens dinâmicas são validadas antes de serem inseridas no HTML.
-- Registro do ScrollTrigger protegido quando a biblioteca não estiver disponível.
-- CSS respeita `prefers-reduced-motion` para usuários que desativam animações no sistema.
-- Removida a pasta `.git` do pacote de distribuição; o histórico Git não é necessário para executar o site.
-
-### Limite de segurança
-
-O painel administrativo desta versão continua sendo demonstrativo e local: senha e catálogo são armazenados no navegador. Não use esse mecanismo para proteger dados ou operações em produção. Para isso, implemente autenticação e autorização no backend, hash de senha, sessões seguras, validação no servidor e proteção CSRF.
-
-
-## 🧪 Auditoria técnica e validações
-
-Esta revisão complementar foi executada em 16/11/2026.
-
-### Correções aplicadas
-
-- Corrigidos os dois caminhos do logotipo para `assets/images/logos/logo.webp`, que é o arquivo existente no pacote.
-- Removidos da lista de imagens permitidas os caminhos de Bugatti e Porsche que não existem nesta distribuição, evitando manter registros locais que apontem para arquivos ausentes.
-- Protegido o registro do `ScrollTrigger`: o plugin só é registrado quando GSAP e ScrollTrigger estão disponíveis.
-- Protegido o salvamento de favoritos contra falhas de armazenamento do navegador.
-- Otimizado o efeito 3D do hero com `gsap.quickTo`, reutilizando tweens em vez de criar uma animação nova a cada movimento do mouse; o efeito fica restrito a dispositivos com ponteiro preciso.
-- Scripts externos JavaScript passaram a usar `defer`, preservando a ordem de execução e reduzindo bloqueio da análise do HTML.
-
-### Verificações executadas
-
-| Verificação | Resultado |
-|---|---|
-| Sintaxe de `app.js` (`node --check`) | Aprovada |
-| Parsing estrutural de HTML | Aprovado |
-| IDs duplicados | Nenhum encontrado |
-| Referências estáticas `$()` sem elemento HTML | Nenhuma encontrada |
-| Handlers inline sem função correspondente | Nenhum encontrado |
-| Parsing de CSS | 223 regras, sem erros de parsing |
-| Integridade dos arquivos de imagem | 10 arquivos verificados, nenhum corrompido |
-| Caminhos locais do logotipo, CSS e JavaScript | Corrigidos/verificados |
-
-### Limitações da validação
-
-A execução automatizada em navegador headless não foi concluída neste ambiente. Portanto, esta auditoria **não certifica** cliques e fluxos ponta a ponta reais, nem substitui testes em Chrome/Safari em aparelhos físicos. Os breakpoints CSS foram inspecionados, mas não foi possível confirmar visualmente o layout em iPad Mini, iPad Pro ou celulares.
-
-Antes de publicar, teste manualmente: navegação e menu mobile; pesquisa/filtros/ordenação; favoritos e exportação; comparação; detalhes e visualização rápida; formulário de test drive; login, redefinição de senha e CRUD administrativo; upload/remoção de imagem; newsletter; downloads do visualizador.
-
-**Segurança:** o painel administrativo continua sendo demonstrativo e exclusivamente local. A senha padrão (`admin123`) e a sessão no `localStorage`/`sessionStorage` não protegem uma aplicação pública. Não use esse mecanismo como autenticação de produção; implemente autenticação e autorização no servidor, hash de senha, sessão segura e validação no backend.
-
-
-## 📱 Estabilidade visual na atualização mobile
-
-- Removida a camada de pré-carregamento em tela cheia e a animação de desaparecimento executada em toda atualização.
-- O fundo escuro e o esquema de cores são definidos em CSS inline no `<head>`, antes de baixar as folhas externas, para evitar um primeiro paint claro nas bordas da viewport.
-- O gesto nativo de rolar/puxar para atualizar não é bloqueado por `overscroll-behavior: none`.
-- A versão do CSS foi atualizada para `20261116-5`, evitando reutilização de cache antigo.
