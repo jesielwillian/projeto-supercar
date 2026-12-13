@@ -8,8 +8,6 @@
 
 **Uma experiência digital dedicada aos supercarros e hipercarros mais extraordinários.**
 
-<sub>Ícones Lucide personalizados em laranja · SVG via Iconify</sub>
-
 </div>
 
 ---
