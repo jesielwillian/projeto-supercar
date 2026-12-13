@@ -12,7 +12,7 @@
 
 ---
 
-A **Supercar Gallery** é uma aplicação web de página única (SPA) para explorar uma coleção de supercarros e hipercarros. A interface reúne catálogo interativo, pesquisa, filtros, detalhes técnicos, favoritos, comparação de veículos, formulário demonstrativo de test drive e uma área administrativa local.
+A **Galeria de Supercarros** é uma aplicação web de página única (SPA) para explorar uma coleção de supercarros e hipercarros. A interface reúne catálogo interativo, pesquisa, filtros, detalhes técnicos, favoritos, comparação de veículos, formulário demonstrativo de test drive e uma área administrativa local.
 
 > Projeto front-end estático desenvolvido com HTML, CSS e JavaScript. Os dados e as operações administrativas desta versão são armazenados no próprio navegador.
 
