@@ -2,7 +2,7 @@
 
 <img src="assets/images/logos/logo.webp" alt="Supercar Gallery" width="104" />
 
-# <img src="https://api.iconify.design/lucide:shield-check.svg?color=%23ff6a00" width="20" height="20" align="absmiddle" alt="shield-check" /> RELATÓRIO DE AUDITORIA
+# <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23ff6a00" width="20" height="20" align="absmiddle" alt="shield-check" /> RELATÓRIO DE AUDITORIA
 ### GALERIA DE SUPERCARROS
 
 **Revisão técnica estática · HTML · CSS · JavaScript · recursos**
@@ -11,7 +11,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:clipboard-list.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="clipboard-list" /> Identificação da auditoria
+## <img src="https://api.iconify.design/lucide/clipboard-list.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="clipboard-list" /> Identificação da auditoria
 
 | Campo | Informação |
 |---|---|
@@ -21,13 +21,13 @@
 | Tipo de validação | Inspeção estática e verificações automatizadas descritas no relatório |
 | Limite | Não substitui testes ponta a ponta em navegador real |
 
-## <img src="https://api.iconify.design/lucide:target.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="target" /> Objetivo e escopo
+## <img src="https://api.iconify.design/lucide/target.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="target" /> Objetivo e escopo
 
 Esta auditoria documenta as correções e verificações registradas para a versão analisada do projeto. O foco foi revisar a estrutura da aplicação, a sintaxe do JavaScript, o HTML, os seletores e referências estáticas, os recursos visuais e alguns comportamentos de carregamento e armazenamento.
 
 A revisão não representa certificação de segurança nem aprovação de todos os fluxos funcionais em ambiente real.
 
-## <img src="https://api.iconify.design/lucide:wrench.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="wrench" /> Correções aplicadas
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="wrench" /> Correções aplicadas
 
 1. Caminhos do logotipo ajustados de `logo.png` para `logo.webp`.
 2. Removidos da lista de imagens permitidas os caminhos de imagens Bugatti e Porsche inexistentes neste pacote.
@@ -41,7 +41,7 @@ A revisão não representa certificação de segurança nem aprovação de todos
 10. Mantida a rolagem nativa em dispositivos móveis, sem aplicar `overscroll-behavior: none`.
 11. Atualizada a versão da URL do CSS para invalidar cache: `style.css?v=20261116-5`.
 
-## <img src="https://api.iconify.design/lucide:check-check.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="check-check" /> Resultados registrados
+## <img src="https://api.iconify.design/lucide/check-check.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="check-check" /> Resultados registrados
 
 | Verificação | Resultado documentado |
 |---|---|
@@ -55,7 +55,7 @@ A revisão não representa certificação de segurança nem aprovação de todos
 | Referências do logo, CSS e JavaScript | Verificadas |
 | Rolagem mobile | Não foi aplicado bloqueio deliberado do gesto nativo de atualização |
 
-## <img src="https://api.iconify.design/lucide:alert-triangle.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="alert-triangle" /> Limitações e pontos de atenção
+## <img src="https://api.iconify.design/lucide/alert-triangle.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="alert-triangle" /> Limitações e pontos de atenção
 
 - A automação headless de navegador não foi concluída no ambiente da auditoria.
 - Não há evidência documentada de testes ponta a ponta reais dos fluxos.
@@ -63,13 +63,13 @@ A revisão não representa certificação de segurança nem aprovação de todos
 - A origem exata do flash visual nos cantos não foi certificada por reprodução no aparelho afetado.
 - Efeitos visuais gerados pelo navegador ou sistema operacional, como feedback nativo de overscroll, não são integralmente controlados pelo CSS do site.
 
-## <img src="https://api.iconify.design/lucide:lock.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="lock" /> Risco de segurança identificado
+## <img src="https://api.iconify.design/lucide/lock.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="lock" /> Risco de segurança identificado
 
 O acesso administrativo desta versão é demonstrativo e local. A senha padrão `admin123`, a redefinição local e o uso de `localStorage`/`sessionStorage` não constituem autenticação segura para produção.
 
 **Recomendação técnica registrada:** não utilizar esse mecanismo para proteger dados ou operações reais. Uma versão de produção deve implementar autenticação e autorização no servidor, hash de senha, sessão segura e validação no backend.
 
-## <img src="https://api.iconify.design/lucide:list-check.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="list-check" /> Checklist de testes manuais pendentes
+## <img src="https://api.iconify.design/lucide/list-check.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="list-check" /> Checklist de testes manuais pendentes
 
 Os itens abaixo devem ser executados em navegador real antes de declarar os fluxos como validados.
 
@@ -90,7 +90,7 @@ Os itens abaixo devem ser executados em navegador real antes de declarar os flux
 - [ ] Ausência de recursos com resposta 404.
 - [ ] Conferência visual do carregamento e do comportamento de atualização mobile.
 
-## <img src="https://api.iconify.design/lucide:file-search.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="file-search" /> Critérios para uma nova rodada
+## <img src="https://api.iconify.design/lucide/file-search.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="file-search" /> Critérios para uma nova rodada
 
 Uma nova rodada de auditoria deve registrar, para cada teste:
 
@@ -100,7 +100,7 @@ Uma nova rodada de auditoria deve registrar, para cada teste:
 4. Evidência reproduzível para falhas (captura, log ou gravação).
 5. Status final: aprovado, reprovado ou não executado.
 
-## <img src="https://api.iconify.design/lucide:file-check.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="file-check" /> Conclusão
+## <img src="https://api.iconify.design/lucide/file-check.svg?color=%23ff6a00" width="17" height="17" align="absmiddle" alt="file-check" /> Conclusão
 
 O relatório-fonte registra correções estáticas e verificações de estrutura, sintaxe e integridade de recursos. Entretanto, como a automação de navegador não foi concluída, os fluxos ponta a ponta e a apresentação visual em dispositivos físicos permanecem **pendentes de validação manual**.
 
